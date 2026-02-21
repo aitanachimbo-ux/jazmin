@@ -1,0 +1,91 @@
+h1 {
+    text-align: center;
+}
+nav{
+    background-color:black;
+}
+body {
+    background-color:black;
+}
+ul{
+    list-style: "none"; 
+  padding: 20px;
+  text-align: center;
+
+}
+li{
+    display: inline-block;
+    margin: 20px;
+
+}
+a{
+    text-decoration: none;
+    color: rgb(199, 41, 41);
+    font-size: 20px;
+}
+a:hover{
+    color: rgb(255, 0, 238);
+}
+body{
+    background-color: rgb(140, 176, 223);
+}
+h1{
+    color:rgb(10, 9, 12);
+}
+#inicio{
+    margin-top: 1200px;
+}
+#servicio{
+    margin-top: 1200px;
+}
+#productos{
+    margin-top: 1200px;
+}
+#contactos{
+    margin-top: 1200px;
+}
+footer{
+    text-align: center;
+    width: 100%;
+    background-color: #f2e3d5;
+    margin-top: 1500px;
+}
+footer h3{
+    font-size: 25px;
+    padding: 10px 0;
+}
+footer p{
+    padding: 3px 0 ;
+    font-size: 17px;
+}
+footer .seccion-1{
+    padding: 10px 0;
+    background-color: #cccccc;
+    color: #0b0f13;
+}
+footer .seccion-1 a{
+   display: block;
+   color: #04080a;
+   text-decoration: none;
+}
+footer .seccion-2{
+    background-color: #e6e6e6;
+    padding: 10px 0;
+    color: #020405;
+}
+footer .redes-sociales{
+    display: flex;
+    justify-content: center;
+}
+footer .redes-sociales a{
+    margin: 0 8px;
+    font-size: 20px;
+}
+@media (min-width: 800px){
+    footer .seccion-1{
+        display: flex;
+    }
+    footer .seccion-1 div{
+        flex-grow: 1;
+    }
+}
